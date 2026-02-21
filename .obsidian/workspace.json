@@ -1,0 +1,297 @@
+{
+  "main": {
+    "id": "61dbccd4d1b113b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "f64768ff3d795b49",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "22105e007677a55c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Совет Старейшин.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Совет Старейшин"
+            }
+          },
+          {
+            "id": "15f9510edaee4de0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Мобильное приложение/авторизация пользователя.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "авторизация пользователя"
+            }
+          },
+          {
+            "id": "e9a9b9644a490bc0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Мобильное приложение/авторизация пользователя и создание семьи привлечение родствеников в мобильном приложении.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "авторизация пользователя и создание семьи привлечение родствеников в мобильном приложении"
+            }
+          },
+          {
+            "id": "995c395c977aeb78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ПРОМПТЫ/Промпт для NotebookLM/«Техническая реализация CareLink Server v2.0».md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "«Техническая реализация CareLink Server v2.0»"
+            }
+          },
+          {
+            "id": "bb3272bce7add21c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Архитектура/NotebookLM/phase1-5/1.4 Архитектурное решение сервера CareLink.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.4 Архитектурное решение сервера CareLink"
+            }
+          },
+          {
+            "id": "06236eebb1b2f845",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Архитектура/NotebookLM/phase1-5/1.4 Архитектурное решение сервера CareLink.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.4 Архитектурное решение сервера CareLink"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "80005264aa504de6",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1392a0070a0fc6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "10b66a3f61ee1f65",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "9dc3706d0ad6802e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "path:\"Архитектура/NotebookLM/phase1-5/\" ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "183d4d9131ccbe68",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "933604b445d32104",
+    "type": "split",
+    "children": [
+      {
+        "id": "95796e6115550350",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "927f03e07066e908",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RoadMap/Личный кодекс (Personal Code).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Личный кодекс (Personal Code)"
+            }
+          },
+          {
+            "id": "da7d94f394d1c473",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Архитектура/NotebookLM/phase1-5/1.4 Архитектурное решение сервера CareLink.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 1.4 Архитектурное решение сервера CareLink"
+            }
+          },
+          {
+            "id": "529b573ba270c803",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "alphabetical",
+                "useHierarchy": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "2534b148c1b1c860",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "9443a8da38584ea1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RoadMap/Личный кодекс (Personal Code).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Личный кодекс (Personal Code)"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "06236eebb1b2f845",
+  "lastOpenFiles": [
+    "Архитектура/NotebookLM/phase1-5/1.3 Структура проекта (Folder Structure).md",
+    "Архитектура/NotebookLM/phase1-5/1.2 Реализация Constitution Engine и оркестрации интентов.md",
+    "Архитектура/NotebookLM/phase1-5/1.1 Структура проекта.md",
+    "Архитектура/NotebookLM/phase1-5/1.15 Формат `prev_hash` и структура цепочки.md",
+    "Архитектура/NotebookLM/phase1-5/1.13 Архитектурное решение Immutable Audit Log.md",
+    "Архитектура/NotebookLM/phase1-5/1.12 Языковая политика Гибридный подход.md",
+    "Архитектура/NotebookLM/phase1-5/1.11 Формат ответа Только обёртка.md",
+    "Архитектура/NotebookLM/phase1-5/1.10 Schema-Driven State Management.md",
+    "Архитектура/NotebookLM/phase1-5/1.9 Реализация Gemini Slot-filling.md",
+    "Архитектура/NotebookLM/phase1-5/1.8 Архитектурная логика Slot-Filling.md",
+    "Архитектура/NotebookLM/phase1-5/1.7 Schema-Driven State Management.md",
+    "Архитектура/NotebookLM/phase1-5/1.6 Личных границ (Boundaries).md",
+    "Архитектура/NotebookLM/phase1-5/1.5 Типы правил для первого релиза.md",
+    "Архитектура/NotebookLM/phase1-5/1.4 Архитектурное решение сервера CareLink.md",
+    "Архитектура/NotebookLM/phase1-5/1.31 README Двуязычный стандарт (Mixed Mode).md",
+    "Архитектура/NotebookLM/phase1-5/1.30 Выбор базового образа Баланс безопасности и отладки.md",
+    "Архитектура/NotebookLM/phase1-5/1.29 Обоснование Зачем нам полноценные Spans?.md",
+    "Архитектура/NotebookLM/phase1-5/1.28 ТЗ на реализацию Prometheus Metrics (Phase 5.2).md",
+    "Архитектура/NotebookLM/phase1-5/1.27 ТЗ на интеграционное тестирование (Фаза 5.1).md",
+    "Архитектура/NotebookLM/phase1-5/1.26 Решение Вариант B (Testcontainers + Mock Gemini).md",
+    "Архитектура/NotebookLM/phase1-5/1.25 Schema-Driven State Management.md",
+    "Архитектура/NotebookLM/phase1-5/1.24 Стратегия реализации trace_id.md",
+    "Архитектура/NotebookLM/phase1-5/1.23 Стратегия ретраев (Retry Strategy).md",
+    "Архитектура/NotebookLM/phase1-5/1.22 Универсальная структура ответа (JSON).md",
+    "Архитектура/NotebookLM/phase1-5/1.21 Системный промпт AI-Медиатора CareLink v2.0.md",
+    "Архитектура/NotebookLM/phase1-5/1.20 Обоснование включения Constitution Guard в Фазу 4.md",
+    "Архитектура/NotebookLM/phase1-5",
+    "Архитектура/NotebookLM",
+    "Без названия",
+    "Архитектура/USERS",
+    "Архитектура",
+    "RND",
+    "Диалоги",
+    "ПРОМПТЫ/Промпт для NotebookLM",
+    "Философия",
+    "ПРОМПТЫ",
+    "Без названия.canvas"
+  ]
+}
