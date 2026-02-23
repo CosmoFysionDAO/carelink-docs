@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ВОПРОСЫ/1.3 AUTH ERC20 NFT.md",
+                "file": "Мобильное приложение/авторизация пользователя.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.3 AUTH ERC20 NFT"
+              "title": "авторизация пользователя"
             }
           }
         ]
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ВОПРОСЫ/1.3 AUTH ERC20 NFT.md",
+                "file": "Мобильное приложение/авторизация пользователя.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из 1.3 AUTH ERC20 NFT"
+              "title": "Исходящие ссылки из авторизация пользователя"
             }
           },
           {
@@ -183,8 +183,16 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "ef16a8492de34438",
+  "active": "10b66a3f61ee1f65",
   "lastOpenFiles": [
+    "add_references.py",
+    "generate_docs.py",
+    "Мобильное приложение/авторизация пользователя и создание семьи привлечение родствеников в мобильном приложении.md",
+    "Мобильное приложение/авторизация пользователя.md",
+    "Адресная Книга Династии.md",
+    "RoadMap/Визард компромиссов.md",
+    "Диалоги/Первый диалог.md",
+    "apply_links.py",
     "ВОПРОСЫ/docs/TechSpec-Mobile-App.md",
     "ВОПРОСЫ/docs/TechSpec-DB-Schema.md",
     "ВОПРОСЫ/docs/TechSpec-DB-Auth-Service.md",
@@ -192,6 +200,7 @@
     "ВОПРОСЫ/docs/TechSpec-Auth-Onboarding.md",
     "ВОПРОСЫ/docs/Security-Backlog-Auth.md",
     "ВОПРОСЫ/docs/FAQ-Auth-Onboarding.md",
+    "ВОПРОСЫ/1.3 AUTH ERC20 NFT.md",
     "ВОПРОСЫ/docs",
     "ВОПРОСЫ/1.2 GoogleMail.md",
     "ВОПРОСЫ/1.1 Google SignIn.md",
@@ -205,13 +214,6 @@
     "ВОПРОСЫ/1.7 идеи экранов и блоков.md",
     "ВОПРОСЫ/1.6 заполнять родственников или онбординг.md",
     "ВОПРОСЫ/1.5 Онбординг и профиль основателя.md",
-    "ВОПРОСЫ/1.4 Кодекс ответственного родителя.md",
-    "ВОПРОСЫ/1.3.5 NFT и почта.md",
-    "ВОПРОСЫ/1.3 AUTH ERC20 NFT.md",
-    "ПРОМПТЫ/Промпт для NotebookLM/Без названия.md",
-    "Без названия 1.md",
-    "Без названия.md",
-    "Без названия 2.md",
     "ВОПРОСЫ",
     "Архитектура/NotebookLM/phase1-5",
     "Архитектура/NotebookLM",
@@ -219,8 +221,6 @@
     "Архитектура",
     "RND",
     "Диалоги",
-    "ПРОМПТЫ/Промпт для NotebookLM",
-    "Философия",
     "Без названия.canvas"
   ]
 }
