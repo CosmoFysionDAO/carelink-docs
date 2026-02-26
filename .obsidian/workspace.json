@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Мобильное приложение/авторизация пользователя.md",
+                "file": "Мобильное приложение/CareLink App — Google Stitch Prompts V1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "авторизация пользователя"
+              "title": "CareLink App — Google Stitch Prompts V1"
             }
           }
         ]
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Мобильное приложение/авторизация пользователя.md",
+                "file": "Мобильное приложение/CareLink App — Google Stitch Prompts V1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из авторизация пользователя"
+              "title": "Исходящие ссылки из CareLink App — Google Stitch Prompts V1"
             }
           },
           {
@@ -183,44 +183,44 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "10b66a3f61ee1f65",
+  "active": "ef16a8492de34438",
   "lastOpenFiles": [
+    "Мобильное приложение/CareLink App — Спецификация Экранов & Cursor AI Промпт.md",
+    "ПРОМПТЫ/CURSOR AI ПРОМПТ.md",
+    "Философия/Инструменты Психологии и Управления Отношениями.md",
+    "Философия/Использование принципов Рэя Далио.md",
+    "Философия/Immutable Logs.md",
+    "Философия/Экосистема CareLink.md",
+    "Философия/Ценностные и Структурирующие Инструменты.md",
+    "Философия/Финансовые и Рыночные Инструменты.md",
+    "Философия/Инструменты Сообщества и Внешней Поддержки.md",
+    "Философия/Геймификация.md",
+    "Философия/Внешний Медиатор.md",
+    "Философия/Аналоги.md",
+    "ВОПРОСЫ/docs/TechSpec-Auth-Onboarding.md",
+    "ВОПРОСЫ/docs/FAQ-Auth-Onboarding.md",
+    "Архитектура/USERS/INTRO.md",
+    "Архитектура/USERS/Круги доверия (Circles of Trust).md",
+    "Архитектура/NotebookLM/phase1-5/1.7 Schema-Driven State Management.md",
+    "Архитектура/NotebookLM/phase1-5/1.5 Типы правил для первого релиза.md",
+    "Архитектура/NotebookLM/phase1-5/1.4 Архитектурное решение сервера CareLink.md",
+    "Архитектура/NotebookLM/phase1-5/1.3 Структура проекта (Folder Structure).md",
+    "Архитектура/NotebookLM/phase1-5/1.2 Реализация Constitution Engine и оркестрации интентов.md",
+    "Архитектура/NotebookLM/phase1-5/1.1 Структура проекта.md",
+    "PII Stripping.md",
+    "ВОПРОСЫ/docs/Security-Backlog-Auth.md",
+    "ВОПРОСЫ/docs/TechSpec-Auth-Service.md",
+    "ВОПРОСЫ/docs/TechSpec-DB-Auth-Service.md",
     "add_references.py",
     "generate_docs.py",
-    "Мобильное приложение/авторизация пользователя и создание семьи привлечение родствеников в мобильном приложении.md",
-    "Мобильное приложение/авторизация пользователя.md",
-    "Адресная Книга Династии.md",
-    "RoadMap/Визард компромиссов.md",
-    "Диалоги/Первый диалог.md",
     "apply_links.py",
-    "ВОПРОСЫ/docs/TechSpec-Mobile-App.md",
-    "ВОПРОСЫ/docs/TechSpec-DB-Schema.md",
-    "ВОПРОСЫ/docs/TechSpec-DB-Auth-Service.md",
-    "ВОПРОСЫ/docs/TechSpec-Auth-Service.md",
-    "ВОПРОСЫ/docs/TechSpec-Auth-Onboarding.md",
-    "ВОПРОСЫ/docs/Security-Backlog-Auth.md",
-    "ВОПРОСЫ/docs/FAQ-Auth-Onboarding.md",
-    "ВОПРОСЫ/1.3 AUTH ERC20 NFT.md",
     "ВОПРОСЫ/docs",
-    "ВОПРОСЫ/1.2 GoogleMail.md",
-    "ВОПРОСЫ/1.1 Google SignIn.md",
-    "ВОПРОСЫ/1.0 Пошаговое выполнение регистрации пользователя.md",
-    "ВОПРОСЫ/1.13 Экран «Тип семьи» и влияние на инвайты и тексты.md",
-    "ВОПРОСЫ/1.12 Зачем CareLink при разводе.md",
-    "ВОПРОСЫ/1.11 сначала verify токена, чат и обновление профиля, потом обмен на JWT.md",
-    "ВОПРОСЫ/1.10 Вход в семью по инвайту — flow для приглашённого.md",
-    "ВОПРОСЫ/1.9 в профиле NFT после этого сценария.md",
-    "ВОПРОСЫ/1.8 Что ещё можно получить из переписки.md",
-    "ВОПРОСЫ/1.7 идеи экранов и блоков.md",
-    "ВОПРОСЫ/1.6 заполнять родственников или онбординг.md",
-    "ВОПРОСЫ/1.5 Онбординг и профиль основателя.md",
     "ВОПРОСЫ",
     "Архитектура/NotebookLM/phase1-5",
     "Архитектура/NotebookLM",
     "Архитектура/USERS",
     "Архитектура",
     "RND",
-    "Диалоги",
     "Без названия.canvas"
   ]
 }
